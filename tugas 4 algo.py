@@ -1,4 +1,6 @@
-
+#Keisha Maulia Attahyah
+#065002600004
+#Laporan praktikum algoritma dan pemograman modul 4
 bulan = int(input("Masukkan bulan (1-12): "))
 tahun = int(input("Masukkan tahun: "))
 
