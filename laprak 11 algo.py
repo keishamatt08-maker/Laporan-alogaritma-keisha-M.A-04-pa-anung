@@ -34,14 +34,13 @@ class DataObjek:
         self._nama = nama
         self._nilai = nilai
 
-    # Getter
     def get_nama(self):
         return self._nama
 
     def get_nilai(self):
         return self._nilai
 
-    # Setter
+   
     def set_nama(self, nama):
         self._nama = nama
 
